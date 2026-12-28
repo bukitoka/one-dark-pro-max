@@ -1,4 +1,5 @@
 {
+  "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
   "name": "One Dark Pro Glass",
   "author": "BoyeDarat",
   "themes": [
@@ -44,6 +45,7 @@
         "tab.inactive_background": "#08090900",
         "tab.active_background": "#080909",
         "search.match_background": "#d19a6644",
+        "search.active_match_background": "#d19a6688",
         "panel.background": "#08090900",
         "panel.focused_border": null,
         "scrollbar.thumb.background": "#4e566680",
@@ -59,6 +61,7 @@
         "editor.highlighted_line.background": null,
         "editor.line_number": "#495162",
         "editor.active_line_number": "#abb2bf",
+        "editor.hover_line_number": "#abb2bf",
         "editor.invisible": null,
         "editor.wrap_guide": "#212121",
         "editor.active_wrap_guide": "#212121",
@@ -94,6 +97,16 @@
         "terminal.ansi.bright_white": "#e6e6e6",
         "terminal.ansi.dim_white": null,
         "link_text.hover": null,
+        "version_control.added": "#a5e075",
+        "version_control.modified": "#e5c07b",
+        "version_control.deleted": "#ff616e",
+        "version_control.renamed": "#61afef",
+        "version_control.conflict": "#d19a66",
+        "version_control.ignored": "#636b78",
+        "version_control.word_added": "#a5e07540",
+        "version_control.word_deleted": "#ff616e40",
+        "version_control.conflict_marker.ours": "#a5e0751a",
+        "version_control.conflict_marker.theirs": "#61afef1a",
         "conflict": null,
         "conflict.background": null,
         "conflict.border": null,
@@ -179,6 +192,46 @@
           }
         ],
         "syntax": {
+          "hint": {
+            "color": "#788ca6",
+            "font_style": null,
+            "font_weight": null
+          },
+          "label": {
+            "color": "#61afef",
+            "font_style": null,
+            "font_weight": null
+          },
+          "namespace": {
+            "color": "#e5c07b",
+            "font_style": null,
+            "font_weight": null
+          },
+          "preproc": {
+            "color": "#c678dd",
+            "font_style": null,
+            "font_weight": null
+          },
+          "primary": {
+            "color": "#abb2bf",
+            "font_style": null,
+            "font_weight": null
+          },
+          "selector": {
+            "color": "#d19a66",
+            "font_style": null,
+            "font_weight": null
+          },
+          "diff.plus": {
+            "color": "#98c379",
+            "font_style": null,
+            "font_weight": null
+          },
+          "diff.minus": {
+            "color": "#E15687",
+            "font_style": null,
+            "font_weight": null
+          },
           "comment": {
             "color": "#7F838C",
             "font_style": null,

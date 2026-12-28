@@ -1,6 +1,6 @@
 id = "one-dark-pro-max"
 name = "One Dark Pro Max"
-version = "0.0.2"
+version = "0.0.3"
 schema_version = 1
 authors = ["Kusuma", "BoyeDarat"]
 description = "One Dark Pro Max/Glass theme for Zed :)"
